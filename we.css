@@ -1,0 +1,55 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+
+.container{
+
+
+    nav{
+          height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        border-bottom: 1px solid black;
+        .logo{
+            font-size: 50px;
+        }
+        .fir{
+            display: flex;
+            gap:20px;
+            a{
+                font-size: 30px;
+                text-decoration: none;
+               
+                text-transform: capitalize;
+                border :1px solid black;
+                padding: 5px 10px;
+                border-radius: 10px;
+            }
+          
+        }
+
+        .rig{
+            display: flex;
+            gap: 10px;
+              button{
+                font-size: 35px;
+                border: none;
+                padding: 5px 10px;
+                border-radius: 10px;
+                color: aliceblue;
+                background-color: black;
+            }
+        }
+    }
+
+    .content{
+        h1{
+            margin-left: 630px;
+            margin-top: 300px;
+            
+        }
+    }
+}
